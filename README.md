@@ -1,13 +1,11 @@
 # 👋 Hello there!
 
 <p align="justify">
-    I'm Ritin, a Computer Science Major at New York University interested in software development and working with data. I'm passionate about creating intuitive and user-friendly web applications and meaningful data products. I'm looking for opportunities to apply my knowledge of web development, data analytics and UI/UX Design in a professional environment!
+    I'm Ritin, a Computer Science graduate from New York University and an Analytical Lead based in Oslo, Norway. My interests lie at the intersection of data analytics, data engineering, and software development. I'm passionate about building meaningful data products, developing scalable data solutions, and translating complex business problems into actionable insights. I enjoy exploring new technologies and building tools that make data more accessible, intuitive, and impactful.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ritin-malhotra/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &#8287;
-  <a href="https://ritindev.github.io/project-portfolio/mail"><img src="https://img.shields.io/badge/-Email-E74A4A?style=for-the-badge&logo=mail.ru&logoColor=white" alt="Email" /></a>
 </p>
 
 # 🛠️ Tools and Technologies
